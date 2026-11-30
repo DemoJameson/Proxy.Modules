@@ -17,7 +17,7 @@
         "@biomejs/biome": "^2.6.8",
         "@nsnanocat/url": "^1.2.6",
         "esbuild": "^0.28.2",
-        "ioredis": "^6.0.0",
+        "ioredis": "^6.1.0",
         "opencc-js": "^1.4.2"
     },
     "dependencies": {
