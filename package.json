@@ -21,6 +21,6 @@
         "opencc-js": "^1.4.2"
     },
     "dependencies": {
-        "@vercel/functions": "^3.12.1"
+        "@vercel/functions": "^3.13.0"
     }
 }
